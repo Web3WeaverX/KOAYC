@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KOAYC BASE HOUSE</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0a0f1c;
+      color: #fff;
+      line-height: 1.6;
+    }
+    header {
+      background: #0a0f1c;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #222;
+    }
+    header h1 {
+      color: #f1c40f;
+      font-size: 20px;
+      margin: 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+    section {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .card {
+      background: #1b2233;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 15px 0;
+    }
+    .highlight {
+      color: #f1c40f;
+    }
+    .btn {
+      display: inline-block;
+      background: #f1c40f;
+      color: #000;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #d4ac0d;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 12px;
+      color: #aaa;
+      border-top: 1px solid #222;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>KOAYC BASE HOUSE</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#tokenomics">Tokenomics</a>
+      <a href="#contracts">Contract Addresses</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#mint">Mint NFT</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>Welcome to the <span class="highlight">KOAYC BASE HOUSE</span></h2>
+    <p>
+      The memecoin built on Solana and Base, creating a new home for the community.
+    </p>
+    <a href="#" class="btn">Buy on Solana</a>
+    <a href="#" class="btn">Buy on Base</a>
+  </section>
+
+  <section>
+    <h2>What is KOAYC BASE HOUSE?</h2>
+    <div class="card">
+      <p>
+        KOAYC BASE HOUSE is a memecoin project launching simultaneously on the Solana and Base blockchains. 
+        Our goal is to create a secure, transparent, and community-driven ecosystem where users can come together to build a new digital home.
+      </p>
+    </div>
+  </section>
+
+  <section id="tokenomics">
+    <h2>Tokenomics</h2>
+    <div class="card"><strong>Total Supply:</strong> 1 Billion</div>
+    <div class="card"><strong>Zero Tax:</strong> 0% — No fees on buys, sells, or transfers</div>
+    <div class="card"><strong>Liquidity:</strong> LP Burnt — Permanently removed for security</div>
+  </section>
+
+  <section id="contracts">
+    <h2>Contract Addresses</h2>
+    <div class="card">
+      <strong>Solana Contract:</strong> Fs7ZiAgW...zp6ZiBAG5 <br/>
+      <button class="btn" onclick="copyText('Fs7ZiAgW...zp6ZiBAG5')">Copy</button>
+    </div>
+    <div class="card">
+      <strong>Base Contract:</strong> 0x2136d62...31157f99 <br/>
+      <button class="btn" onclick="copyText('0x2136d62...31157f99')">Copy</button>
+    </div>
+  </section>
+
+  <section id="roadmap">
+    <h2>Roadmap</h2>
+    <div class="card">
+      <h3>Phase 1: Launch</h3>
+      <ul>
+        <li>Official website launched</li>
+        <li>Platform goes live</li>
+        <li>Contract addresses revealed</li>
+        <li>Dextools and tracking activated</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Phase 2: Building Unique NFTs</h3>
+      <ul>
+        <li>Limited-edition NFT collection launched</li>
+        <li>Massive social media push</li>
+        <li>Merchandise release</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Phase 3: Global Expansion</h3>
+      <ul>
+        <li>Global partnerships</li>
+        <li>Strategic alliances with Web3 & lifestyle brands</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="mint">
+    <h2>Mint Your NFT</h2>
+    <div class="card" style="text-align:center;">
+      <p>KOAYC NFT</p>
+      <button class="btn" onclick="alert('Minting NFT (demo only)')">Mint NFT</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2024 KOAYC BASE HOUSE. All rights reserved.
+  </footer>
+
+  <script>
+    function copyText(text) {
+      navigator.clipboard.writeText(text).then(() => {
+        alert("Copied: " + text);
+      });
+    }
+  </script>
+</body>
+        </html>
